@@ -4,6 +4,8 @@ A reproducible record-matching experiment on DBLP-ACM and three product benchmar
 
 The learned matcher reaches F1 0.981 on DBLP-ACM and 0.667–0.771 on the product benchmarks. No original test split combines F1 at least 0.90 with a supported hard-recall gap; the highest-scoring dataset has only two hard positives. Reweighting Walmart-Amazon's fixed trigram matcher to DBLP-ACM's pair/positive mix raises F1 from 0.370 to 0.824 without changing predictions.
 
+[What a high score hides](https://stefanmanja.com/writing/what-a-high-score-hides/) explains how the mix of test cases changed the matcher’s score without changing its predictions.
+
 ## Method registration and provenance
 
 Methods were committed locally before their corresponding runs. Each registration commit was first pushed to GitHub together with its results. The history preserves the method versions and recorded sequence, but does not independently establish execution timing or provide external, pre-execution timestamped registration.
